@@ -1,0 +1,34 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Aventura con Snoopy 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>💫 La aventura de Snoopy 💫</h1>
+
+<div id="game">
+  <img src="images/snoopy.jpg" id="player">
+</div>
+
+<p id="message">Recoge las cosas bonitas ✨</p>
+<p id="counter">Objetos: 0 / 10</p>
+
+<!-- Controles móviles -->
+<div class="mobile-controls">
+  <button class="arrow" ontouchstart="move('left')" onmousedown="move('left')">⬅️</button>
+  <button class="arrow" ontouchstart="move('right')" onmousedown="move('right')">➡️</button>
+</div>
+<!-- Final -->
+<div id="final" class="hidden">
+  <h2>💖 Lo logramos 💖</h2>
+  <img src="images/sammy yo 1 (1).jpeg">
+  <img src="images/sammy yo 1 (2).jpeg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
